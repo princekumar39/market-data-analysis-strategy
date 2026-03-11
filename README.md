@@ -147,6 +147,14 @@ Through this project the following concepts were explored:
 
 ---
 
+## Strategy Example
+
+Moving Average Crossover
+
+Buy signal → MA20 > MA50  
+Sell signal → MA20 < MA50
+
+
 ## 🔧 Tools Used
 
 - Python  
